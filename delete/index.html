@@ -13,33 +13,35 @@ footer { margin-top: 3rem; border-top: 1px solid #ccc; font-size: 0.9rem; }
 <body>
 <h1>Delete your Frict data</h1>
 <p>Updated 2026-11-30</p>
-<p>This page covers the Frict app for Android (<code>app.frict.android</code>), published by Geoffrey Freeman. It tells you how to delete the data Frict holds about you. The <a href="/">privacy policy</a> describes that data in full.</p>
-<p>Frict keeps your data in two places: on your phone, and on the Frict server of each account you added. Each server is run by an operator, such as your employer, your school or someone in your household.</p>
+<p>This page covers the Frict app for Android (<code>app.frict.android</code>), developed by Geoffrey Freeman. It tells you how to delete the data Frict holds about you. The <a href="/">privacy policy</a> describes that data in full.</p>
+<p>The app’s developer doesn’t receive or store your data. The app sends it only to the Frict server of each account you added, and to Google for push messages. Each Frict server is run by an <strong>operator</strong>, usually whoever runs your sign-in system, such as your employer, your school or someone in your household. The operator holds and controls the data on that server.</p>
 
-<h2>Delete an account from the app</h2>
+<h2>Delete an account in the app</h2>
 <ol>
 <li>Open Frict.</li>
 <li>Under the account, tap <strong>Remove this account</strong>, then <strong>Remove</strong>.</li>
 </ol>
 <p>The account’s server first deletes your enrollment (your user ID, username, the public halves of your keys and their certificates, your phone’s Firebase installation ID and the app version) and all your sign-in requests. Then the app deletes the account’s keys, settings and label on the phone. Your other accounts stay.</p>
 <p>When you remove your last account, the app also asks Google to delete its Firebase installation ID.</p>
-<p>If the server can’t be reached, the app offers <strong>Remove anyway</strong>. That deletes the account from the phone only, and the server keeps your enrollment. To delete it there, ask the operator, as below.</p>
+<p>If the app shows <strong>The server could not be told</strong>, its <strong>Remove anyway</strong> deletes the account and its keys from the phone only, and the server keeps your enrollment. To delete it there, ask the server’s operator, as below.</p>
 
 <h2>Delete your data without the app</h2>
 <p>Uninstalling Frict deletes everything it keeps on the phone, but nothing on any server.</p>
-<p>To delete your data on a Frict server, contact its operator: usually whoever runs your sign-in system. Give them your username on that system.</p>
-<p>If your account’s server is <code>api.frict.app</code>, we are its operator. Email <a href="mailto:contact@frict.app">contact@frict.app</a> with your username on that sign-in system, and ask us to delete your Frict data. We delete your enrollment and all your sign-in requests from the server.</p>
+<p>To delete your data on a Frict server, contact the administrator of the Frict server you enrolled with, and give them your username on your sign-in system. They delete your enrollment and its sign-in requests.</p>
+
+<h2>Contact the developer</h2>
+<p>If you can’t reach your server’s operator, or have questions about the app, email <a href="mailto:contact@frict.app">contact@frict.app</a>. The developer replies within 30 days. Only a server’s operator can delete the data that server holds.</p>
 
 <h2>What is kept, and for how long</h2>
-<p>These are the server’s defaults. The operator can change them, and decides on its own logs and backups.</p>
+<p>The default Frict server keeps:</p>
 <ul>
-<li><strong>Sign-in requests</strong> are deleted automatically about 24 hours after each one expires, even if you do nothing. If the operator sets the “I didn’t start this” window longer than 24 hours, they are kept that long instead.</li>
+<li><strong>Sign-in requests</strong> for about 24 hours after each one expires, then deletes them, even if you do nothing. If the operator sets the “I didn’t start this” window longer than 24 hours, they are kept that long instead.</li>
 <li><strong>Unfinished enrollments.</strong> If you never finished enrolling, the server deletes your username and user ID about 24 hours after the enrollment code expires.</li>
-<li><strong>Service logs</strong> record events with your user ID, and your username once your enrollment is set up. They are kept until the operator deletes them.</li>
-<li><strong>Backups and saved logs.</strong> If the operator deploys with the tool that comes with the server, each deploy backs up the server’s data and saves its service logs, and keeps those of the newest 5 deploys. Your data leaves them when the deploys that saved it are no longer among the newest 5.</li>
-<li><strong>Your sign-in system’s records</strong>, such as the Frict device on your account there, belong to its operator. Deleting your Frict data doesn’t delete them.</li>
-<li><strong>Google</strong> removes a deleted Firebase installation ID from its live and backup systems within 180 days. An installation ID that isn’t deleted, for example after you uninstall the app, is deleted after about 270 days without use.</li>
+<li><strong>Service logs</strong> with your user ID, and your username once your enrollment is set up, until the operator deletes them.</li>
+<li><strong>Backups and saved logs</strong>, if the operator deploys with the tool that comes with the server. Each deploy backs up the server’s data and saves its service logs, and keeps those of the newest 5 deploys. Your data leaves them when the deploys that saved it are no longer among the newest 5.</li>
 </ul>
+<p>The operator decides on its own logs and backups. Your sign-in system’s records, such as the Frict device on your account there, belong to its operator, and deleting your Frict data doesn’t delete them.</p>
+<p>Google removes a deleted Firebase installation ID from its live and backup systems within 180 days. An installation ID that isn’t deleted, for example after you uninstall the app, is deleted after about 270 days without use.</p>
 
 <footer>
 <p>Frict is free, open-source software, licensed under the GNU GPL v3.0. It is provided as is, without warranty of any kind, and without any promise of support. Suggestions and bug reports are welcome as GitHub issues: <a href="https://github.com/frict-auth/frict-android/issues">frict-android</a> for the app, <a href="https://github.com/frict-auth/frict-server/issues">frict-server</a> for the server.</p>
